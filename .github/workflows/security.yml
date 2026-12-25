@@ -34,6 +34,6 @@ jobs:
       - name: Fetch Repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Run Gosec
-        uses: securego/gosec@5eb1d104ef85ff2c905c877eb600e8c1dee33a22 # master
+        uses: securego/gosec@3e309094c05c469c5b2b2c6c07a8514f24a639f0 # master
         with:
           args: ./...
